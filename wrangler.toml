@@ -1,16 +1,18 @@
 # ============================================================
 # wrangler.toml — Cloudflare Pages Configuration
 # ============================================================
-# Cách deploy:
-#   npm run deploy
+# LƯU Ý QUAN TRỌNG:
+# Khi deploy qua GitHub Integration, build command và output directory
+# được cấu hình trong Cloudflare Dashboard, KHÔNG phải trong file này.
 #
-# Lần đầu cần:
+# Cấu hình trong Dashboard:
+#   Build command:     npm run build
+#   Build output dir:  dist
+#
+# Deploy bằng CLI (alternative):
 #   npx wrangler login
 #   npm run deploy
 # ============================================================
 
 name = "lyric-cinematic-experience"
 pages_build_output_dir = "dist"
-
-[build]
-command = "npm run build"
